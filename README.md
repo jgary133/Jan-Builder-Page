@@ -2,24 +2,17 @@
 
 My personal Builder Page, where I introduce myself, my projectsand the things I enjoy building.
 
-## About
+## Something about me
 
-I'm a student from Czechia learning how to build things with code. I enjoy creating new projects and learning something new.
+Hello, I'm a student from Czechia learning how to build things with code. I enjoy creating new projects and learning something new.
 
 ## Projects
 
-The page includes some of my projects and interests:
+The page includes some of my projects which I have created:
 
-- HistoryDrop — a YouTube project about interesting moments and stories from history.
+- HistoryDrop — a YouTube canal about historic fun facts
 - CAD modelling — my experience with 3D modelling.
 - 3D printing — projects and useful things I've made with my Bambu Lab A1 Combo.
-
-## Tech Stack
-
-- HTML
-- CSS
-- GitHub
-- GitHub Pages
 
 ## Screenshots
 
